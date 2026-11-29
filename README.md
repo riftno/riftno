@@ -1,17 +1,12 @@
 # About me
 
-I'm rift and I love coding!
+meow
 
-- Language(s):
+# Language(s):
 
 [![cpp](https://skillicons.dev/icons?i=cpp&perline=3)]()
 
-- Learning reverse engineering, game hacking!
-
-# Socials
-
-[YouTube](https://www.youtube.com/@riftisgodly)
-[TikTok](www.tiktok.com/@riftisgodly)
+# Learning reverse engineering
 
 ---
 
